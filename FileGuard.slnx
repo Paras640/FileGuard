@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="FileGuard.Core/FileGuard.Core.csproj" />
+  <Project Path="FileGuard.Desktop/FileGuard.Desktop.csproj" />
+  <Project Path="FileGuard.Tests/FileGuard.Tests.csproj" />
+  <Project Path="FileGuard.Web/FileGuard.Web.csproj" />
+  <Project Path="FileGuard.Windows/FileGuard.Windows.csproj" />
+</Solution>
